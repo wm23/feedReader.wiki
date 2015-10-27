@@ -1,4 +1,7 @@
-# FeedItem
+# Model
+
+
+## FeedItem
 
 Contains information about single post on news group.
 
